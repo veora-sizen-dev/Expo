@@ -26,6 +26,12 @@ internal final class MissingMicrophonePermissionException: Exception {
   }
 }
 
+internal final class CameraUnavailableException: Exception {
+  override var reason: String {
+    "The camera is not available on this device. A simulator can have no camera, and a device restriction can disable the camera"
+  }
+}
+
 internal final class MissingCurrentViewControllerException: Exception {
   override var reason: String {
     "Cannot determine currently presented view controller"
