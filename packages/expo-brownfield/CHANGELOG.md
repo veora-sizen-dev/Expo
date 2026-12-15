@@ -1,5 +1,16 @@
 # Changelog
 
+## 59.1.0
+
+### Minor Changes
+
+- [iOS] Support Swift Package Manager projects in `build:ios`. ([#54996](https://github.com/expo/expo/pull/54996) by [@chrfalch](https://github.com/chrfalch))
+
+### Patch Changes
+
+- [iOS] Make `build:ios` fail when the brownfield framework contains nested frameworks, which the App Store rejects, and print the XCFrameworks that the host app must embed. ([#54997](https://github.com/expo/expo/pull/54997) by [@chrfalch](https://github.com/chrfalch))
+- Support Swift Package Manager in `npx expo prebuild`. Prebuild marks the framework target with `EXPO_SPM_INHERIT_APP_WIRING` and does not edit `ios/Podfile`. `expo-brownfield build:ios` still needs CocoaPods. ([#54991](https://github.com/expo/expo/pull/54991) by [@chrfalch](https://github.com/chrfalch))
+
 ## 59.0.0
 
 ### Major Changes
