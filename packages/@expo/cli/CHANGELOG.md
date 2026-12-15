@@ -1,5 +1,21 @@
 # Changelog
 
+## 59.0.2
+
+### Patch Changes
+
+- Fixed handling of malformed request URLs in the `expo serve` static server. ([#55436](https://github.com/expo/expo/pull/55436) by [@hassankhan](https://github.com/hassankhan))
+- Under Swift Package Manager, `expo prebuild` adds the app target's package dependencies to framework targets that set `EXPO_SPM_INHERIT_APP_WIRING = YES`, and bases them on the `ReactNativeSPM.xcconfig` that React Native generates. It also copies the app target's expo-constants and expo-updates resource phases, so those modules find their resource bundles inside the framework. ([#54991](https://github.com/expo/expo/pull/54991) by [@chrfalch](https://github.com/chrfalch))
+- Updated dependencies. ([#54991](https://github.com/expo/expo/pull/54991), [#55371](https://github.com/expo/expo/pull/55371), [#55516](https://github.com/expo/expo/pull/55516))
+  - @expo/config-plugins@59.0.1
+  - expo-server@59.0.1
+  - @expo/log-box@59.0.2
+  - @expo/config@59.0.1
+  - @expo/inline-modules@0.3.1
+  - @expo/prebuild-config@59.0.1
+  - @expo/router-server@59.0.2
+  - @expo/metro-config@59.0.2
+
 ## 59.0.1
 
 ### Patch Changes

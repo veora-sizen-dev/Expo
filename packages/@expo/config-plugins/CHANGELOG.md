@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.1
+
+### Patch Changes
+
+- Add `IOSConfig.SwiftPackageManager.getSwiftPMMarkerPath` and `getSwiftPMMarkerPaths`, which find the marker that React Native writes into each Xcode project it sets up for Swift Package Manager. ([#54991](https://github.com/expo/expo/pull/54991) by [@chrfalch](https://github.com/chrfalch))
+
 ## 59.0.0
 
 ### Major Changes
