@@ -1,5 +1,13 @@
 # Changelog
 
+## 58.1.3
+
+### Patch Changes
+
+- On Android, decode photos to fit the Compose `Image` size and avoid crashes when drawing large images. ([#55410](https://github.com/expo/expo/pull/55410) by [@hakilee](https://github.com/hakilee))
+- [iOS] Add `assetName` to `TabView.Tab` to use an image from the app's asset catalog as a tab icon. ([#55499](https://github.com/expo/expo/pull/55499) by [@hakilee](https://github.com/hakilee))
+- [Android] Share a single download and decode when multiple Compose views load the same image at once. ([#55514](https://github.com/expo/expo/pull/55514) by [@hakilee](https://github.com/hakilee))
+
 ## 58.1.2
 
 ### Patch Changes

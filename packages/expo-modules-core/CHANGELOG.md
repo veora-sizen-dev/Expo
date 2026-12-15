@@ -1,5 +1,12 @@
 # Changelog
 
+## 58.2.3
+
+### Patch Changes
+
+- [iOS] Fix a `Pressable` around a SwiftUI `Host` firing together with the SwiftUI control that was tapped. ([#55490](https://github.com/expo/expo/pull/55490) by [@nishan-agent](https://github.com/nishan-agent))
+- [iOS] Fix a `Pressable` around a SwiftUI `Host` not firing when the tapped content does not handle touches, such as `Text`. ([#55554](https://github.com/expo/expo/pull/55554) by [@gabrieldonadel](https://github.com/gabrieldonadel))
+
 ## 58.2.2
 
 ### Patch Changes

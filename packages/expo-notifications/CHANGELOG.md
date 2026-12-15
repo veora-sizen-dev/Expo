@@ -1,5 +1,11 @@
 # Changelog
 
+## 58.1.12
+
+### Patch Changes
+
+- [iOS] Fix `getPermissionsAsync` blocking the async functions of other modules, such as `expo-secure-store`, until iOS returns the notification settings. ([#53509](https://github.com/expo/expo/pull/53509) by [@galangel](https://github.com/galangel))
+
 ## 58.1.11
 
 ### Patch Changes
